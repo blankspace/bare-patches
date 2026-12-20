@@ -17,11 +17,11 @@ Then pick the Bare APK (`Bare-<version>-arm64-v8a.apk` from the
 ## Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/blankspace/bare-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| Patch | Bare | What it does |
-|---|---|---|
-| Disable toolbar swipe up | 2.2.0 | A swipe up on the bottom toolbar no longer opens the tab switcher ([bare-browser#427](https://github.com/BareBrowser/bare-browser/issues/427)). The top toolbar's swipe down, the sideways swipe and the gestures that hide the toolbar still work. |
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Bare**](PATCHES.md#bare-orgbarebrowser) | 1 | `2.2.0` | [`org.barebrowser`](https://play.google.com/store/apps/details?id=org.barebrowser) |
 <!-- PATCHES_END -->
 
 ## Notes
